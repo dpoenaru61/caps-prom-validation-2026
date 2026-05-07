@@ -1,0 +1,17 @@
+true_band,pred_band,count,row_pct
+Low,Low,497,0.7309
+Low,Med-low,150,0.2206
+Low,Med-high,29,0.0426
+Low,High,4,0.0059
+Med-low,Low,20,0.0332
+Med-low,Med-low,355,0.5897
+Med-low,Med-high,177,0.294
+Med-low,High,50,0.0831
+Med-high,Low,9,0.0137
+Med-high,Med-low,14,0.0212
+Med-high,Med-high,397,0.6024
+Med-high,High,239,0.3627
+High,Low,2,0.0039
+High,Med-low,5,0.0098
+High,Med-high,16,0.0314
+High,High,487,0.9549

@@ -1,0 +1,5 @@
+condition,n_pairs,kappa,interpretation,exact_accuracy,low_n,low_sensitivity
+EA,806,0.6253,substantial,0.5955,257,0.607
+ARM,566,0.8724,almost perfect,0.8445,153,0.8235
+CDH,274,0.8808,almost perfect,0.8613,66,1.0
+HD,805,0.7129,substantial,0.6733,204,0.7304

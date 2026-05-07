@@ -1,0 +1,25 @@
+domain,n_pairs,kappa,interpretation,exact_accuracy,low_n,low_sensitivity
+gi_blood_stool_band,72,0.0,slight,0.875,0,
+gi_gas_bloating_band,88,0.3529,fair,0.2955,34,0.5588
+gi_heartburn_band,100,0.361,fair,0.34,28,0.3929
+gi_nausea_vomiting_band,100,0.3812,fair,0.32,33,0.6061
+gi_stomach_discomfort_band,96,0.4163,moderate,0.3854,28,0.7143
+gi_bowel_movements_band,91,0.5275,moderate,0.4835,30,0.6667
+gi_food_drink_limits_band,100,0.5325,moderate,0.53,27,0.5185
+gi_stomach_pain_band,98,0.6103,substantial,0.5408,19,1.0
+gi_constipation_band,90,0.6836,substantial,0.6444,31,0.6129
+gi_choking_gagging_band,100,0.7065,substantial,0.69,32,0.4375
+gi_trouble_swallowing_band,100,0.7158,substantial,0.72,35,0.4
+gi_total_band,100,0.7431,substantial,0.72,28,0.9286
+armqol_bowel_symptoms_band,50,0.7547,substantial,0.7,17,0.6471
+pedsql_emotional_band,200,0.7855,substantial,0.745,52,0.9038
+armqol_social_functioning_band,50,0.7892,substantial,0.74,17,0.6471
+armqol_emotional_functioning_band,50,0.8037,almost perfect,0.76,16,0.6875
+armqol_urinary_symptoms_band,50,0.8296,almost perfect,0.78,11,1.0
+pedsql_psychosocial_band,200,0.8379,almost perfect,0.8,49,0.9388
+pedsql_social_band,200,0.8426,almost perfect,0.805,50,0.92
+pedsql_physical_band,200,0.8668,almost perfect,0.845,46,1.0
+pedsql_total_band,200,0.8848,almost perfect,0.865,46,1.0
+armqol_total_band,50,0.8999,almost perfect,0.88,13,0.8462
+pedsql_school_band,91,0.9035,almost perfect,0.8901,24,1.0
+armqol_body_image_band,41,0.9588,almost perfect,0.9512,9,0.8889

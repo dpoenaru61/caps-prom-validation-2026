@@ -1,0 +1,2 @@
+total_pairs,overall_kappa,overall_interpretation,overall_exact_accuracy,overall_low_sensitivity,domains_substantial_or_better,domains_moderate,domains_fair,domains_poor,best_domain,best_domain_kappa,worst_domain,worst_domain_kappa
+2529,0.6323,substantial,0.5698,0.5364,17,6,8,1,gi_blood_stool_band,1.0,resp_shortness_breath_band,0.1493
